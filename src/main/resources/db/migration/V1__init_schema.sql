@@ -50,7 +50,6 @@ CREATE TABLE inventory_items (
     warehouse_id       BIGINT NOT NULL REFERENCES warehouses (id),
     quantity_on_hand   INTEGER NOT NULL DEFAULT 0 CHECK (quantity_on_hand >= 0),
     quantity_reserved  INTEGER NOT NULL DEFAULT 0 CHECK (quantity_reserved >= 0),
-    version            BIGINT NOT NULL DEFAULT 0,
     CONSTRAINT uq_inventory_product_warehouse UNIQUE (product_id, warehouse_id),
     CONSTRAINT chk_inventory_reserved_le_on_hand CHECK (quantity_reserved <= quantity_on_hand)
 );
