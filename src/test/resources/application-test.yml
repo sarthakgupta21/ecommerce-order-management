@@ -1,0 +1,20 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+
+app:
+  seed:
+    enabled: false
+  order:
+    default-tax-rate: 0.18
+    return-window-days: 30
+  async:
+    core-pool-size: 2
+    max-pool-size: 2
+    queue-capacity: 50

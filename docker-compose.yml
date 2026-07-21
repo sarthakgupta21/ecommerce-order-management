@@ -1,0 +1,18 @@
+# Local development database only. Not used for deploying the application itself
+# (containerized deployment is explicitly out of scope for this assignment) —
+# this just gives a disposable Postgres to run against.
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: ecommerce-postgres
+    environment:
+      POSTGRES_DB: ecommerce
+      POSTGRES_USER: ecommerce
+      POSTGRES_PASSWORD: ecommerce
+    ports:
+      - "5432:5432"
+    volumes:
+      - ecommerce-pgdata:/var/lib/postgresql/data
+
+volumes:
+  ecommerce-pgdata:
