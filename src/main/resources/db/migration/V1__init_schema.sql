@@ -159,6 +159,7 @@ CREATE TABLE payments (
     id               BIGSERIAL PRIMARY KEY,
     order_id         BIGINT NOT NULL UNIQUE REFERENCES orders (id),
     amount           NUMERIC(12, 2) NOT NULL,
+    amount_refunded  NUMERIC(12, 2) NOT NULL DEFAULT 0,
     status           VARCHAR(20) NOT NULL CHECK (status IN
         ('PENDING', 'CAPTURED', 'FAILED', 'REFUNDED', 'PARTIALLY_REFUNDED')),
     method           VARCHAR(30) NOT NULL,

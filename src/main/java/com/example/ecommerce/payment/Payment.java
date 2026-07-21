@@ -29,6 +29,10 @@ public class Payment {
     @Column(nullable = false, precision = 12, scale = 2)
     private BigDecimal amount;
 
+    @Column(name = "amount_refunded", nullable = false, precision = 12, scale = 2)
+    @Builder.Default
+    private BigDecimal amountRefunded = BigDecimal.ZERO;
+
     @Enumerated(EnumType.STRING)
     @Column(nullable = false, length = 20)
     private PaymentStatus status;
