@@ -119,7 +119,7 @@ CREATE TABLE shipments (
     id               BIGSERIAL PRIMARY KEY,
     order_id         BIGINT NOT NULL REFERENCES orders (id),
     warehouse_id     BIGINT NOT NULL REFERENCES warehouses (id),
-    status           VARCHAR(20) NOT NULL DEFAULT 'PACKED' CHECK (status IN ('PACKED', 'SHIPPED', 'DELIVERED')),
+    status           VARCHAR(20) NOT NULL DEFAULT 'PENDING' CHECK (status IN ('PENDING', 'PACKED', 'SHIPPED', 'DELIVERED')),
     tracking_number  VARCHAR(100),
     packed_at        TIMESTAMPTZ,
     shipped_at       TIMESTAMPTZ,
