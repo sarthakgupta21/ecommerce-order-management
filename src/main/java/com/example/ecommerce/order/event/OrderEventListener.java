@@ -11,6 +11,7 @@ import com.example.ecommerce.order.OrderRepository;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.scheduling.annotation.Async;
+import org.springframework.transaction.annotation.Propagation;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.transaction.event.TransactionPhase;
 import org.springframework.transaction.event.TransactionalEventListener;
@@ -53,7 +54,7 @@ public class OrderEventListener {
      */
     @Async
     @TransactionalEventListener(phase = TransactionPhase.AFTER_COMMIT)
-    @Transactional
+    @Transactional(propagation = Propagation.REQUIRES_NEW)
     public void createShipments(OrderPlacedEvent event) {
         List<OrderItem> items = orderItemRepository.findByOrderId(event.orderId());
         Map<Long, List<OrderItem>> byWarehouse = items.stream().collect(Collectors.groupingBy(OrderItem::getWarehouseId));

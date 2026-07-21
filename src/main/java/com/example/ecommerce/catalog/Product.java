@@ -32,7 +32,10 @@ public class Product {
     @Column(columnDefinition = "TEXT")
     private String description;
 
-    @ManyToOne(fetch = FetchType.LAZY, optional = false)
+    // EAGER: every ProductResponse includes category name/id, so this association is read on
+    // effectively every fetch - lazy would just mean an extra query (or a LazyInitializationException
+    // once the read transaction that loaded the Product has closed, since open-in-view is disabled).
+    @ManyToOne(fetch = FetchType.EAGER, optional = false)
     @JoinColumn(name = "category_id", nullable = false)
     private Category category;
 

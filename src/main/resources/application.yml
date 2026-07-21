@@ -3,7 +3,7 @@ spring:
     name: ecommerce-order-management
 
   datasource:
-    url: jdbc:postgresql://localhost:5432/ecommerce
+    url: jdbc:postgresql://localhost:5433/ecommerce
     username: ecommerce
     password: ecommerce
     driver-class-name: org.postgresql.Driver

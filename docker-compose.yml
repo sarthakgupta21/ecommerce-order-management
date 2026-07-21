@@ -10,7 +10,9 @@ services:
       POSTGRES_USER: ecommerce
       POSTGRES_PASSWORD: ecommerce
     ports:
-      - "5432:5432"
+      # Host port 5433, not 5432 - avoids clashing with a locally-installed Postgres that may
+      # already be bound to 5432 (common on dev machines and true in this environment).
+      - "5433:5432"
     volumes:
       - ecommerce-pgdata:/var/lib/postgresql/data
 
