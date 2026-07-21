@@ -38,6 +38,11 @@ common        - Shared exceptions, global exception handler, error response shap
 config        - Security, async executor, OpenAPI, data seeding
 ```
 
+Within each feature package, code is further split by layer: `model/` (entities, enums),
+`repo/` (Spring Data repositories), `service/` (business logic), `dto/` (request/response
+records), `controller/` (`@RestController`s) - not every feature has all five (e.g. `payment`
+has no `controller`, since nothing calls it directly over HTTP).
+
 ### The core correctness requirement: no oversold inventory
 
 Reservation uses a single atomic conditional `UPDATE` per (product, warehouse) rather than

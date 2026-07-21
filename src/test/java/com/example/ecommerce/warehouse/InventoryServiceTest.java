@@ -1,5 +1,11 @@
 package com.example.ecommerce.warehouse;
 
+import com.example.ecommerce.warehouse.model.InventoryItem;
+import com.example.ecommerce.warehouse.model.Warehouse;
+import com.example.ecommerce.warehouse.model.WarehouseAllocation;
+import com.example.ecommerce.warehouse.repo.InventoryItemRepository;
+import com.example.ecommerce.warehouse.service.InventoryService;
+
 import com.example.ecommerce.common.exception.ConflictException;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;

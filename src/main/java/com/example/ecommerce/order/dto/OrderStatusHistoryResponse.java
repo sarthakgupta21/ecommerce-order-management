@@ -1,7 +1,7 @@
 package com.example.ecommerce.order.dto;
 
-import com.example.ecommerce.order.OrderStatus;
-import com.example.ecommerce.order.OrderStatusHistory;
+import com.example.ecommerce.order.model.OrderStatus;
+import com.example.ecommerce.order.model.OrderStatusHistory;
 
 import java.time.Instant;
 

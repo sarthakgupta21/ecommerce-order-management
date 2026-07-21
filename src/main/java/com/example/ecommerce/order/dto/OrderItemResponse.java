@@ -1,7 +1,7 @@
 package com.example.ecommerce.order.dto;
 
-import com.example.ecommerce.order.OrderItem;
-import com.example.ecommerce.order.OrderItemStatus;
+import com.example.ecommerce.order.model.OrderItem;
+import com.example.ecommerce.order.model.OrderItemStatus;
 
 import java.math.BigDecimal;
 

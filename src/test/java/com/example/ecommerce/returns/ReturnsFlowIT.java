@@ -1,7 +1,7 @@
 package com.example.ecommerce.returns;
 
 import com.example.ecommerce.support.AbstractIntegrationTest;
-import com.example.ecommerce.user.Role;
+import com.example.ecommerce.user.model.Role;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.junit.jupiter.api.Test;

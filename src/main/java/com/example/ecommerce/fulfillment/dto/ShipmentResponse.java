@@ -1,7 +1,7 @@
 package com.example.ecommerce.fulfillment.dto;
 
-import com.example.ecommerce.fulfillment.Shipment;
-import com.example.ecommerce.fulfillment.ShipmentStatus;
+import com.example.ecommerce.fulfillment.model.Shipment;
+import com.example.ecommerce.fulfillment.model.ShipmentStatus;
 
 import java.time.Instant;
 

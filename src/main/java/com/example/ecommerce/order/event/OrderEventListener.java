@@ -1,13 +1,13 @@
 package com.example.ecommerce.order.event;
 
-import com.example.ecommerce.audit.AuditService;
-import com.example.ecommerce.fulfillment.Shipment;
-import com.example.ecommerce.fulfillment.ShipmentRepository;
-import com.example.ecommerce.notification.NotificationService;
-import com.example.ecommerce.order.Order;
-import com.example.ecommerce.order.OrderItem;
-import com.example.ecommerce.order.OrderItemRepository;
-import com.example.ecommerce.order.OrderRepository;
+import com.example.ecommerce.audit.service.AuditService;
+import com.example.ecommerce.fulfillment.model.Shipment;
+import com.example.ecommerce.fulfillment.repo.ShipmentRepository;
+import com.example.ecommerce.notification.service.NotificationService;
+import com.example.ecommerce.order.model.Order;
+import com.example.ecommerce.order.model.OrderItem;
+import com.example.ecommerce.order.repo.OrderItemRepository;
+import com.example.ecommerce.order.repo.OrderRepository;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.scheduling.annotation.Async;

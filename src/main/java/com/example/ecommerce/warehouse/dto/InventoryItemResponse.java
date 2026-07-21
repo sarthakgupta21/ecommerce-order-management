@@ -1,6 +1,6 @@
 package com.example.ecommerce.warehouse.dto;
 
-import com.example.ecommerce.warehouse.InventoryItem;
+import com.example.ecommerce.warehouse.model.InventoryItem;
 
 public record InventoryItemResponse(
         Long id,

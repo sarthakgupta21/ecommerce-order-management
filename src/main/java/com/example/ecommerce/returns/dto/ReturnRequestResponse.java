@@ -1,7 +1,7 @@
 package com.example.ecommerce.returns.dto;
 
-import com.example.ecommerce.returns.ReturnRequest;
-import com.example.ecommerce.returns.ReturnStatus;
+import com.example.ecommerce.returns.model.ReturnRequest;
+import com.example.ecommerce.returns.model.ReturnStatus;
 
 import java.time.Instant;
 

@@ -1,6 +1,6 @@
 package com.example.ecommerce.catalog.dto;
 
-import com.example.ecommerce.catalog.Category;
+import com.example.ecommerce.catalog.model.Category;
 
 public record CategoryResponse(
         Long id,

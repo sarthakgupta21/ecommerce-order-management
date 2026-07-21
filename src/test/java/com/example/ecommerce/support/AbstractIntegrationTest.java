@@ -1,8 +1,8 @@
 package com.example.ecommerce.support;
 
-import com.example.ecommerce.user.Role;
-import com.example.ecommerce.user.User;
-import com.example.ecommerce.user.UserRepository;
+import com.example.ecommerce.user.model.Role;
+import com.example.ecommerce.user.model.User;
+import com.example.ecommerce.user.repo.UserRepository;
 import org.junit.jupiter.api.Tag;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;

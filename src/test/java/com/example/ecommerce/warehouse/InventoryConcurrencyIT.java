@@ -1,9 +1,15 @@
 package com.example.ecommerce.warehouse;
 
-import com.example.ecommerce.catalog.Category;
-import com.example.ecommerce.catalog.CategoryRepository;
-import com.example.ecommerce.catalog.Product;
-import com.example.ecommerce.catalog.ProductRepository;
+import com.example.ecommerce.warehouse.model.InventoryItem;
+import com.example.ecommerce.warehouse.model.Warehouse;
+import com.example.ecommerce.warehouse.repo.InventoryItemRepository;
+import com.example.ecommerce.warehouse.repo.WarehouseRepository;
+import com.example.ecommerce.warehouse.service.InventoryService;
+
+import com.example.ecommerce.catalog.model.Category;
+import com.example.ecommerce.catalog.repo.CategoryRepository;
+import com.example.ecommerce.catalog.model.Product;
+import com.example.ecommerce.catalog.repo.ProductRepository;
 import com.example.ecommerce.common.exception.ConflictException;
 import com.example.ecommerce.support.AbstractIntegrationTest;
 import org.junit.jupiter.api.Test;

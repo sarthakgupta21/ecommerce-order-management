@@ -1,10 +1,20 @@
 package com.example.ecommerce.fulfillment;
 
+import com.example.ecommerce.fulfillment.model.Shipment;
+import com.example.ecommerce.fulfillment.model.ShipmentStatus;
+import com.example.ecommerce.fulfillment.repo.ShipmentRepository;
+import com.example.ecommerce.fulfillment.service.ShipmentService;
+import com.example.ecommerce.order.model.Order;
+import com.example.ecommerce.order.model.OrderItem;
+import com.example.ecommerce.order.model.OrderStatus;
+import com.example.ecommerce.order.repo.OrderItemRepository;
+import com.example.ecommerce.order.repo.OrderRepository;
+import com.example.ecommerce.order.repo.OrderStatusHistoryRepository;
+
 import com.example.ecommerce.common.exception.ConflictException;
 import com.example.ecommerce.common.exception.ForbiddenException;
-import com.example.ecommerce.order.*;
-import com.example.ecommerce.user.Role;
-import com.example.ecommerce.warehouse.InventoryService;
+import com.example.ecommerce.user.model.Role;
+import com.example.ecommerce.warehouse.service.InventoryService;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;

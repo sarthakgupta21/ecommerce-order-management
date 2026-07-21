@@ -1,8 +1,8 @@
 package com.example.ecommerce.config;
 
-import com.example.ecommerce.user.Role;
-import com.example.ecommerce.user.User;
-import com.example.ecommerce.user.UserRepository;
+import com.example.ecommerce.user.model.Role;
+import com.example.ecommerce.user.model.User;
+import com.example.ecommerce.user.repo.UserRepository;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.security.crypto.password.PasswordEncoder;

@@ -37,9 +37,22 @@ further for a newer Docker release.
 
 Package-by-feature under `com.example.ecommerce`: `user`, `catalog`, `warehouse`, `cart`,
 `pricing`, `order`, `payment`, `fulfillment`, `returns`, `notification`, `audit`, `common`,
-`config`. Each feature package generally has: entity classes at the package root, a `dto`
-subpackage (Java records), a `web` subpackage (`@RestController`s), and services at the package
-root alongside the entities.
+`config`. Within each feature package, layers are further split into subpackages:
+
+```
+<feature>/
+  model/       - JPA entities and enums
+  repo/        - Spring Data repositories
+  service/     - business logic, @Transactional boundaries
+  dto/         - request/response records
+  controller/  - @RestControllers
+```
+
+Not every feature has all five - e.g. `payment` and `notification` have no `controller`/`dto`
+since nothing calls them directly over HTTP; `order` additionally has an `event/` subpackage for
+`OrderPlacedEvent` and its listener, which doesn't fit the five-layer split cleanly. When adding
+a new class, put it in the matching subpackage of its feature rather than at the feature
+package's root.
 
 Cross-references between aggregates (e.g. `OrderItem` → warehouse, `Cart` → customer) mostly use
 plain `Long` id fields rather than JPA `@ManyToOne` relations, specifically to avoid needing

@@ -1,6 +1,6 @@
 package com.example.ecommerce.pricing.dto;
 
-import com.example.ecommerce.pricing.DiscountType;
+import com.example.ecommerce.pricing.model.DiscountType;
 import jakarta.validation.constraints.*;
 
 import java.math.BigDecimal;

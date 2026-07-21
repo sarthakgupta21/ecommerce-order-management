@@ -1,6 +1,6 @@
 package com.example.ecommerce.pricing.dto;
 
-import com.example.ecommerce.pricing.TaxRule;
+import com.example.ecommerce.pricing.model.TaxRule;
 
 import java.math.BigDecimal;
 

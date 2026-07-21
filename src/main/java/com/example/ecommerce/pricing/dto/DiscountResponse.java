@@ -1,7 +1,7 @@
 package com.example.ecommerce.pricing.dto;
 
-import com.example.ecommerce.pricing.Discount;
-import com.example.ecommerce.pricing.DiscountType;
+import com.example.ecommerce.pricing.model.Discount;
+import com.example.ecommerce.pricing.model.DiscountType;
 
 import java.math.BigDecimal;
 import java.time.Instant;

@@ -1,6 +1,6 @@
 package com.example.ecommerce.cart.dto;
 
-import com.example.ecommerce.cart.CartItem;
+import com.example.ecommerce.cart.model.CartItem;
 
 import java.math.BigDecimal;
 

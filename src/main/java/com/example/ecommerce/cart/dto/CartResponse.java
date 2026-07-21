@@ -1,7 +1,7 @@
 package com.example.ecommerce.cart.dto;
 
-import com.example.ecommerce.cart.Cart;
-import com.example.ecommerce.cart.CartStatus;
+import com.example.ecommerce.cart.model.Cart;
+import com.example.ecommerce.cart.model.CartStatus;
 
 import java.math.BigDecimal;
 import java.util.List;

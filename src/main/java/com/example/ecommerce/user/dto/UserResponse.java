@@ -1,7 +1,7 @@
 package com.example.ecommerce.user.dto;
 
-import com.example.ecommerce.user.Role;
-import com.example.ecommerce.user.User;
+import com.example.ecommerce.user.model.Role;
+import com.example.ecommerce.user.model.User;
 
 public record UserResponse(
         Long id,
